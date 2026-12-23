@@ -1,0 +1,7 @@
+{
+  "id": "redis",
+  "title": "Redis",
+  "group": "middleware",
+  "order": 2,
+  "description": "Redis 数据结构与底层编码、单线程模型、持久化、过期与淘汰、主从复制、哨兵、集群、分布式锁与缓存问题。"
+}
