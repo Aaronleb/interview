@@ -1,0 +1,7 @@
+{
+  "id": "algorithm",
+  "title": "算法基础",
+  "group": "basic",
+  "order": 4,
+  "description": "面试中常见的算法与数据结构基础。题目可持续在本目录中补充。"
+}

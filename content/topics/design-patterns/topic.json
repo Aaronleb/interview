@@ -1,0 +1,7 @@
+{
+  "id": "design-patterns",
+  "title": "设计模式",
+  "group": "basic",
+  "order": 3,
+  "description": "常见设计模式的意图、结构与适用场景。题目可持续在本目录中补充。"
+}
