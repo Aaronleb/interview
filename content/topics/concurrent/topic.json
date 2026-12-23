@@ -1,0 +1,7 @@
+{
+  "id": "concurrent",
+  "title": "高并发",
+  "group": "basic",
+  "order": 2,
+  "description": "并发编程、线程模型与常见面试考点。题目可持续在本目录中补充。"
+}

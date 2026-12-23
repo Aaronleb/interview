@@ -1,0 +1,7 @@
+{
+  "id": "mybatis",
+  "title": "MyBatis",
+  "group": "framework",
+  "order": 1,
+  "description": "MyBatis 映射、缓存、插件与常见面试题。题目可持续在本目录中补充。"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "mq",
+  "title": "MQ",
+  "group": "middleware",
+  "order": 1,
+  "description": "消息队列的投递语义、可靠性、顺序与积压处理。题目可持续在本目录中补充。"
+}

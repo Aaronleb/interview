@@ -1,19 +1,30 @@
 {
   "name": "interview",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Java 面试知识库：按知识点浏览题目，每道题有独立详解页。",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "vuepress dev docs",
-    "build": "vuepress build docs"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
   },
-  "author": "",
-  "license": "ISC",
+  "license": "MIT",
+  "dependencies": {
+    "highlight.js": "^11.13.0",
+    "markdown-it": "^15.2.1",
+    "markdown-it-anchor": "^10.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
   "devDependencies": {
-    "@vuepress/plugin-docsearch": "^2.0.0-beta.61",
-    "@vuepress/plugin-search": "^2.0.0-beta.61",
-    "vuepress": "^2.0.0-beta.61",
-    "vuepress-plugin-autobar": "github:boboidream/vuepress-bar"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }

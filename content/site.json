@@ -1,0 +1,13 @@
+{
+  "title": "面试笔记",
+  "subtitle": "Java 面试知识库",
+  "description": "按知识点整理中高级 Java 面试题。每个知识点可维护多道题目，每道题都有独立详解页，方便复习与持续补充。",
+  "audience": "准备面试",
+  "purpose": "帮助复习面试问题",
+  "scope": "中高级 Java 面试问题点",
+  "groups": [
+    { "id": "basic", "title": "Java 基础" },
+    { "id": "framework", "title": "Java 框架" },
+    { "id": "middleware", "title": "中间件" }
+  ]
+}

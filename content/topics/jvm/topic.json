@@ -1,0 +1,7 @@
+{
+  "id": "jvm",
+  "title": "JVM",
+  "group": "basic",
+  "order": 1,
+  "description": "Java 虚拟机：垃圾回收、运行时数据区、类加载与双亲委派。"
+}

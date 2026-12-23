@@ -1,0 +1,7 @@
+{
+  "id": "spring",
+  "title": "Spring",
+  "group": "framework",
+  "order": 2,
+  "description": "Spring IoC、AOP、事务与容器相关面试题。题目可持续在本目录中补充。"
+}

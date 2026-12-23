@@ -1,0 +1,7 @@
+{
+  "id": "spring-cloud",
+  "title": "Spring Cloud",
+  "group": "framework",
+  "order": 3,
+  "description": "微服务治理、注册发现、配置与网关相关面试题。题目可持续在本目录中补充。"
+}
