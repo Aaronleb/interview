@@ -5,6 +5,7 @@ const dist = 'dist'
 const html = readFileSync(join(dist, 'index.html'), 'utf8')
 const topicsDir = 'content/topics'
 const routes = []
+const basePath = process.env.VITE_BASE_PATH || '/'
 
 for (const topic of readdirSync(topicsDir)) {
   const dir = join(topicsDir, topic)
@@ -24,4 +25,4 @@ for (const route of routes) {
 }
 
 copyFileSync(join(dist, 'index.html'), join(dist, '404.html'))
-console.log(`Prerendered ${routes.length} routes`)
+console.log(`Prerendered ${routes.length} routes for base ${basePath}`)

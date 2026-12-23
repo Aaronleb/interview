@@ -35,6 +35,12 @@ function escapeHtml(value: string): string {
     .replace(/"/g, '&quot;')
 }
 
+function resolveAssetUrl(src: string): string {
+  if (!src.startsWith('/') || src.startsWith('//')) return src
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+  return `${base}${src}`
+}
+
 function highlightCode(code: string, lang: string): string {
   if (lang && hljs.getLanguage(lang)) {
     return hljs.highlight(code, { language: lang, ignoreIllegals: true }).value
@@ -72,7 +78,7 @@ md.renderer.rules.image = (tokens: Token[], idx: number) => {
   const token = tokens[idx]
   const src = String(token.attrGet('src') ?? '')
   const alt = token.content || String(token.attrGet('alt') ?? '')
-  return `<figure class="md-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" loading="lazy" />${
+  return `<figure class="md-figure"><img src="${escapeHtml(resolveAssetUrl(src))}" alt="${escapeHtml(alt)}" loading="lazy" />${
     alt ? `<figcaption>${escapeHtml(alt)}</figcaption>` : ''
   }</figure>`
 }
