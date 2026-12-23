@@ -1,9 +1,18 @@
 import { useEffect, useState } from 'react'
 import { applyTheme, getPreferredTheme } from '../lib/theme'
 import type { ThemeMode } from '../types'
+import { Icon } from './Icons'
+
+function getInitialTheme(): ThemeMode {
+  if (typeof document !== 'undefined') {
+    const current = document.documentElement.getAttribute('data-theme')
+    if (current === 'dark' || current === 'light') return current
+  }
+  return 'light'
+}
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<ThemeMode>('light')
+  const [theme, setTheme] = useState<ThemeMode>(getInitialTheme)
 
   useEffect(() => {
     const initial = getPreferredTheme()
@@ -17,15 +26,20 @@ export function ThemeToggle() {
     applyTheme(next)
   }
 
+  const label = theme === 'light' ? '切换到深色模式' : '切换到浅色模式'
+
   return (
     <button
       type="button"
-      className="icon-button"
+      className="icon-button theme-toggle"
       onClick={toggle}
-      aria-label={theme === 'light' ? '切换到深色模式' : '切换到浅色模式'}
-      title={theme === 'light' ? '深色模式' : '浅色模式'}
+      aria-label={label}
+      title={label}
     >
-      {theme === 'light' ? '深色' : '浅色'}
+      <span className="theme-toggle__icons" aria-hidden="true">
+        <Icon name="sun" size={18} className={theme === 'light' ? 'is-visible' : ''} />
+        <Icon name="moon" size={18} className={theme === 'dark' ? 'is-visible' : ''} />
+      </span>
     </button>
   )
 }

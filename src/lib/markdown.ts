@@ -61,8 +61,8 @@ md.renderer.rules.fence = (tokens: Token[], idx: number) => {
   const langLabel = lang || 'code'
   return [
     '<div class="code-block">',
-    `<div class="code-block__bar"><span>${escapeHtml(langLabel)}</span>`,
-    '<button type="button" class="code-block__copy" data-copy-code>复制</button></div>',
+    `<div class="code-block__bar"><span class="code-block__lang"><span class="code-block__dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="code-block__lang-name">${escapeHtml(langLabel)}</span></span>`,
+    '<button type="button" class="code-block__copy" data-copy-code aria-label="复制代码"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>复制</span></button></div>',
     `<pre><code class="hljs language-${escapeHtml(langLabel)}">${highlighted}</code></pre>`,
     '</div>',
   ].join('')
