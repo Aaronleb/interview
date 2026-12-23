@@ -1,0 +1,7 @@
+{
+  "id": "mysql",
+  "title": "MySQL",
+  "group": "basic",
+  "order": 5,
+  "description": "MySQL 存储引擎、索引与 B+ 树、事务与 MVCC、锁、日志、SQL 调优与高可用架构。"
+}
