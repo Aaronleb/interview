@@ -11,6 +11,7 @@ const VISUALS: Record<string, { icon: IconName; tone: TopicTone; short: string }
   mybatis: { icon: 'database', tone: 'blue', short: 'SQL' },
   'spring-cloud': { icon: 'cloud', tone: 'cyan', short: 'Cloud' },
   mq: { icon: 'message', tone: 'orange', short: 'MQ' },
+  mysql: { icon: 'database', tone: 'rose', short: 'MySQL' },
 }
 
 export function getTopicVisual(topicId: string, title = '') {
